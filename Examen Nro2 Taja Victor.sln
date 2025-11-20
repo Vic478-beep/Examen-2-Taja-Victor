@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Servidor", "Servidor\Servidor.csproj", "{78207B45-4C51-4D6E-9B45-BBDFE820A8F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cliente", "Cliente\Cliente.csproj", "{EABD41D3-ADE8-4C87-8A51-B470B4156658}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78207B45-4C51-4D6E-9B45-BBDFE820A8F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78207B45-4C51-4D6E-9B45-BBDFE820A8F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78207B45-4C51-4D6E-9B45-BBDFE820A8F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78207B45-4C51-4D6E-9B45-BBDFE820A8F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EABD41D3-ADE8-4C87-8A51-B470B4156658}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EABD41D3-ADE8-4C87-8A51-B470B4156658}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EABD41D3-ADE8-4C87-8A51-B470B4156658}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EABD41D3-ADE8-4C87-8A51-B470B4156658}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
